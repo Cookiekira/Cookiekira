@@ -1,4 +1,5 @@
 ## Hi there 👋
+[me](https://oddc.link) · [email](mailto:me@oddc.link) · [blog](https://oddc.link/blog)
 
 <!--
 **Cookiekira/Cookiekira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
